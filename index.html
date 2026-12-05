@@ -21,6 +21,10 @@
   .t{font-size:17px;font-weight:700;margin:4px 0 4px;color:#14264f}
   .d{font-size:13.5px;color:#4b5563;line-height:1.6}
   .open{font-size:12.5px;color:#14264f;font-weight:600;margin-top:8px}
+  .row{display:block;padding:9px 0;border-top:1px solid #eee;text-decoration:none;color:#14264f;font-size:14px;font-weight:600}
+  .row:first-of-type{margin-top:10px}
+  .row em{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:#6b7280}
+  .row:hover span{text-decoration:underline}
   footer{margin-top:36px;font-size:12px;color:#9ca3af}
 </style>
 </head>
@@ -57,12 +61,17 @@
     <div class="open">Open PDF →</div>
   </a>
 
-  <a class="card" href="https://drive.google.com/drive/folders/1Ie0o4TlmwHndOUaHHkRRl6SPMDEv16F_" target="_blank">
+  <div class="card" id="manuals">
     <div class="yr">2012 – 2013 · Seoul Metropolitan Police Agency</div>
     <div class="t">Forensic Handbooks · Guidance · Newsletter</div>
-    <div class="d">시약별 잠재지문 처리 매뉴얼(Basic Yellow 40 · Cyanoacrylate · Rhodamine 6G · DMAC), 성폭력·가정폭력·아동학대 증거수집 권고(2013), 과학수사 소식지. 전부 직접 집필. Latent print handbooks, evidence-collection guidance and a forensic newsletter, written by me.</div>
-    <div class="open">폴더 열기 · Open folder →</div>
-  </a>
+    <div class="d">잠재지문 시약별 처리 매뉴얼, 증거수집 권고, 과학수사 소식지. 전부 직접 집필. Written by Ikjoon Oh.</div>
+    <a class="row" href="manuals/Basic_Yellow_40.pdf" target="_blank"><span>Basic Yellow 40 처리 매뉴얼</span><em>Latent print handbook · Basic Yellow 40</em></a>
+    <a class="row" href="manuals/Cyanoacrylate.pdf" target="_blank"><span>시아노아크릴레이트(강력순간접착제) 훈증 매뉴얼</span><em>Latent print handbook · Cyanoacrylate fuming</em></a>
+    <a class="row" href="manuals/Rhodamine_6G.pdf" target="_blank"><span>Rhodamine 6G 처리 매뉴얼</span><em>Latent print handbook · Rhodamine 6G</em></a>
+    <a class="row" href="manuals/DMAC.pdf" target="_blank"><span>DMAC 처리 매뉴얼</span><em>Latent print handbook · DMAC</em></a>
+    <a class="row" href="manuals/Evidence_Collection_Guidance_2013.pdf" target="_blank"><span>성폭력·가정폭력·아동학대 증거수집 권고 (2013)</span><em>Evidence-collection guidance for sexual, domestic and child abuse cases</em></a>
+    <a class="row" href="manuals/Forensic_Newsletter.pdf" target="_blank"><span>서울청 과학수사 소식지</span><em>Seoul forensic newsletter</em></a>
+  </div>
 
   <footer>© Korean National Police Agency · Seoul Metropolitan Police Agency. Shared as published.</footer>
 </div>
